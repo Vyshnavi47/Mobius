@@ -1,0 +1,237 @@
+/* --- Global Container Styling --- */
+.fourth-section-container {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    color: #0a2371; /* Dark blue color */
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+/* --- Tier Cards Container (April, Starter, Plus) --- */
+.tier-cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: nowrap;
+    margin-bottom: 50px;
+}
+
+.pricing-card {
+    width: 330px;
+    flex-shrink: 0;
+    border: 1px solid #dcdcdc;
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+    transition: all 0.3s;
+}
+
+/* Popular Tag */
+.popular-tag {
+    position: absolute;
+    top: 0;
+    right: 20px;
+    background-color: #f0f0f0;
+    color: #0a2371;
+    padding: 5px 15px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.tier-name {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0a2371;
+    margin-bottom: 10px;
+}
+
+.price-box {
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 25px;
+}
+
+.price-amount {
+    font-size: 48px;
+    font-weight: bold;
+    color: #0a2371;
+    line-height: 1;
+}
+
+.price-frequency {
+    font-size: 18px;
+    color: #0a2371;
+    font-weight: 500;
+    margin-left: 5px;
+    padding-bottom: 4px; /* Align to the bottom of the amount */
+}
+
+.feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px 0;
+    flex-grow: 1;
+}
+
+.feature-list li {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.checkmark {
+    color: #008000; /* Green checkmark */
+    font-weight: bold;
+    margin-right: 10px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.get-started-button {
+    background-color: white;
+    color: #0a2371;
+    border: 1px solid #0a2371;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s;
+    width: 100%; /* Full width button */
+    text-align: center;
+}
+
+.get-started-button:hover {
+    background-color: #f0f0f0;
+}
+
+/* --- Advance Tier (Bottom Bar) --- */
+.advance-tier-container {
+    background-color: #0a2371; /* Dark blue background */
+    color: white;
+    border-radius: 10px;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.advance-content-left {
+    flex-basis: 70%;
+}
+
+.advance-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.advance-subtitle {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.advance-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.advance-feature-item {
+    font-size: 15px;
+    flex-basis: calc(50% - 10px); /* Two columns layout */
+    display: flex;
+    align-items: center;
+}
+
+.advance-feature-item .checkmark {
+    color: #66cc66; /* Lighter green checkmark for contrast */
+    margin-right: 8px;
+}
+
+.advance-content-right {
+    flex-basis: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.advance-content-right .price-box {
+    margin-bottom: 15px;
+}
+
+.advance-content-right .price-amount {
+    color: white;
+}
+
+.advance-content-right .price-frequency {
+    color: white;
+}
+
+.advance-content-right .get-started-button {
+    background-color: white;
+    color: #0a2371;
+    border: none;
+    width: auto;
+}
+
+/* --- Media Queries --- */
+@media (max-width: 1100px) {
+    .pricing-card {
+        flex-basis: 30%;
+    }
+}
+
+@media (max-width: 900px) {
+    .pricing-card {
+        width: 100%;
+        flex-basis: 100%;
+    }
+    .tier-cards-container {
+        flex-wrap: wrap;
+    }
+    .advance-tier-container {
+       
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .advance-content-left, .advance-content-right {
+        flex-basis: 100%;
+    }
+    .advance-content-right {
+        align-items: flex-start;
+        margin-top: 20px;
+    }
+    .advance-features {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+@media (max-width: 600px) {
+    .pricing-card {
+        width: 100%;
+    }
+    .advance-features {
+        flex-direction: column;
+        gap: 5px;
+    }
+}

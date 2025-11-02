@@ -1,0 +1,202 @@
+/* --- Global Container Styling --- */
+.third-section-container {
+    background-color: #f7f9fc; /* Light background color below the testimonials */
+    font-family: Arial, sans-serif;
+    padding-top: 50px; /* Space above the testimonials section */
+}
+
+.section-title {
+    color: #0a2371; /* Dark blue color approximation */
+    font-size: 32px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* --- Testimonials Section --- */
+.testimonials-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.testimonial-cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.testimonial-card {
+    width: 300px;
+    border: 1px solid #e0e0e0;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    background-color: white;
+}
+
+.video-placeholder {
+    height: 150px;
+    background-color: #f0f0f0; /* Light background for the top part */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.play-button {
+    font-size: 40px;
+    color: #0a2371; /* Dark blue play button */
+    cursor: pointer;
+}
+
+.testimonial-text-box {
+    background-color: #0a2371; /* Dark blue background for text */
+    color: white;
+    padding: 20px;
+    position: relative;
+    min-height: 120px; /* Ensures consistent height */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.testimonial-text-box p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.testimonial-text-box strong {
+    font-weight: bold;
+}
+
+.arrow-button {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: white;
+    color: #0a2371;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 18px;
+    transform: rotate(-45deg); /* To make it look like the icon in the screenshot */
+}
+
+/* Action Buttons */
+.testimonial-actions {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 80px;
+}
+
+.customer-button {
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.light-button {
+    background-color: white;
+    color: #0a2371;
+    border: 1px solid #0a2371;
+}
+
+.dark-button {
+    background-color: #0a2371;
+    color: white;
+    border: none;
+}
+
+.light-button:hover {
+    background-color: #f0f0f0;
+}
+
+.dark-button:hover {
+    background-color: #0d3092;
+}
+
+/* --- Why Choose Us Section --- */
+.why-choose-us-section {
+    background-color: white;
+    padding: 60px 20px 80px 20px;
+}
+
+.why-choose-us-section .section-title {
+    margin-bottom: 40px;
+}
+
+.advantages-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.advantage-card {
+    width: 300px;
+    border: 1px solid #e0e0e0;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: left;
+    min-height: 220px; /* Ensures vertical alignment */
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.advantage-icon-box {
+    font-size: 30px;
+    color: #0a2371;
+    margin-bottom: 20px;
+}
+
+.advantage-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0a2371;
+    margin-bottom: 10px;
+}
+
+.advantage-description {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 1000px) {
+    .testimonial-card, .advantage-card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 650px) {
+    .testimonial-card, .advantage-card {
+        width: 90%; /* Stack cards vertically on small screens */
+        margin-bottom: 20px;
+    }
+    .testimonial-actions {
+        display: flex;
+        flex-direction: column;
+    }
+    .customer-button {
+        margin: 10px 0;
+    }
+}

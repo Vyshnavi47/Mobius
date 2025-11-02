@@ -1,0 +1,280 @@
+/* --- Global Hero Container Styling --- */
+body{
+    margin:0;
+    
+}
+.hero-container {
+    min-height: 100vh;
+    /* Gradient approximation */
+    background: linear-gradient(to right, #210955, #0a2371);
+    color: white;
+    font-family: Arial, sans-serif; /* Fallback font */
+}
+
+/* --- Header Styling --- */
+.hero-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 80px; /* Equivalent to p-6 lg:px-20 in Tailwind */
+}
+
+.logo-brand {
+    /* Styles for the logo container */
+}
+
+.brand-text {
+    font-size: 20px;
+    font-weight: 600;
+    /* Gradient for the logo text */
+    background: linear-gradient(to right, #a78bfa, #ffffff); /* Purple to white gradient */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px; /* Space between links */
+    /* Hide on smaller screens, show on larger (desktop) */
+    display: none; 
+}
+
+@media (min-width: 1024px) { /* Equivalent to lg: in Tailwind */
+    .nav-links {
+        display: flex;
+    }
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    transition: color 0.15s;
+}
+
+.nav-link:hover {
+    color: white;
+}
+
+.more-dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #1f2937; /* Dark background for dropdown */
+    padding: 8px;
+    border-radius: 6px;
+    margin-top: 4px;
+    right: 0;
+    white-space: nowrap;
+    z-index: 10;
+}
+
+.more-dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 4px 8px;
+    font-size: 14px;
+    color: white;
+    text-decoration: none;
+}
+
+.get-started-btn {
+    background-color: white;
+    color: black;
+    padding: 8px 24px;
+    border-radius: 8px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.get-started-btn:hover {
+    background-color: #e5e7eb; /* Gray 200 equivalent */
+}
+
+/* --- Hero Content Styling --- */
+.hero-content-wrapper {
+    display: flex;
+    flex-direction: column;
+    padding: 40px 16px 80px 16px; /* Vertical padding and small horizontal padding */
+    align-items: center;
+    max-width: 1280px; /* Max width for content */
+    margin: 0 auto;
+}
+
+@media (min-width: 1024px) {
+    .hero-content-wrapper {
+        flex-direction: row;
+        padding: 40px 80px 80px 80px;
+        align-items: flex-start;
+        justify-content: space-between;
+    }
+}
+
+/* Left Text Area */
+.hero-text-area {
+    margin-bottom: 48px; /* mb-12 */
+    max-width: 600px;
+}
+
+@media (min-width: 1024px) {
+    .hero-text-area {
+        width: 50%;
+        margin-bottom: 0;
+    }
+}
+
+.hero-headline {
+    font-size: 48px; /* text-4xl to 6xl */
+    font-weight: 800; /* extabold */
+    line-height: 1.15;
+}
+
+@media (min-width: 768px) {
+    .hero-headline {
+        font-size: 60px; /* md:text-6xl */
+    }
+}
+
+.headline-highlight {
+    font-size: 72px; /* text-7xl to 8xl */
+    font-weight: 900; /* black */
+    /* Gradient for the highlighted text */
+    background: linear-gradient(to right, #a78bfa, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block; /* Essential for text gradient */
+}
+
+@media (min-width: 768px) {
+    .headline-highlight {
+        font-size: 96px; /* md:text-8xl */
+    }
+}
+
+
+.hero-tagline {
+    margin-top: 24px;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.main-cta-btn {
+    margin-top: 32px;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    color: #210955; /* Dark purple color */
+    padding: 12px 32px;
+    border-radius: 9999px; /* full rounded */
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+    transition: background-color 0.3s;
+}
+
+.main-cta-btn:hover {
+    background-color: #e5e7eb;
+}
+
+.cta-arrow {
+    margin-left: 8px;
+}
+
+/* Right E-book Promo Area */
+.ebook-promo-area {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+    padding-bottom: 80px;
+}
+
+@media (min-width: 1024px) {
+    .ebook-promo-area {
+        width: 50%;
+        justify-content: flex-end;
+    }
+}
+
+.ebook-image-container {
+    position: relative;
+    padding: 16px;
+}
+
+.ebook-visual-placeholder {
+    width: 256px; /* w-64 */
+    height: 384px; /* h-96 */
+    background-color: rgba(107, 114, 128, 0.5); /* Gray 700/50 */
+    border-radius: 8px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5); /* shadow-2xl */
+    transform: rotate(3deg) scale(1.05); /* transform effects */
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    text-align: center;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(4px);
+}
+
+.ebook-text {
+    /* Contains all text inside the placeholder */
+}
+
+.year-text {
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.hiring-text {
+    font-size: 36px;
+    font-weight: 900;
+    color: #fcd34d; /* Yellow 300 equivalent */
+    line-height: 1.1;
+}
+
+.guide-text {
+    margin-top: 16px;
+    font-size: 14px;
+}
+
+
+.book-icon {
+    position: absolute;
+    bottom: -10px;
+    right: 16px;
+    background-color: rgba(59, 130, 246, 0.8); /* Blue 500/80 */
+    padding: 12px;
+    border-radius: 9999px; /* full rounded */
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); /* shadow-xl */
+}
+
+.book-icon svg {
+    color: white;
+    width: 24px;
+    height: 24px;
+}
+
+.ebook-download-link {
+    position: absolute;
+    bottom: 0px; /* Positioned relative to the promo area */
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+    color: white;
+    transition: text-decoration 0.3s;
+}
+
+.ebook-download-link:hover {
+    text-decoration: underline;
+}

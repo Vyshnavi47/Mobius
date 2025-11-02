@@ -1,0 +1,162 @@
+/* --- Global Container Styling --- */
+.fifth-section-container {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Header Section --- */
+.coaching-header {
+    margin-bottom: 50px;
+}
+
+.coaching-title {
+    color: #0a2371; /* Dark blue color */
+    font-size: 32px;
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.coaching-subtitle {
+    font-size: 18px;
+    color: #555;
+    text-align: left;
+    max-width: 600px;
+}
+
+.schedule-link {
+    color: #0a2371;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* --- Coaching Cards Container --- */
+.coaching-cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: nowrap;
+}
+
+.coaching-card {
+  flex-basis: 50%;
+  flex-shrink: 0;
+    max-width: 550px;
+    border: 2px solid #0a2371; /* Blue border */
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: all 0.3s;
+}
+
+.plan-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #0a2371;
+    margin-bottom: 5px;
+}
+
+.plan-subtitle {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 25px;
+    min-height: 40px; /* Ensure similar height for subtitles */
+}
+
+.price-box {
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 30px;
+}
+
+.price-amount {
+    font-size: 56px;
+    font-weight: bold;
+    color: #0a2371;
+    line-height: 1;
+}
+
+.price-duration {
+    font-size: 18px;
+    color: #555;
+    font-weight: 500;
+    margin-left: 5px;
+    padding-bottom: 8px; /* Align to the bottom of the amount */
+}
+
+.feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 40px 0;
+    flex-grow: 1; /* Pushes the button to the bottom */
+}
+
+.feature-list li {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.checkmark {
+    color: #00a000; /* Green checkmark */
+    font-weight: bold;
+    margin-right: 15px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.get-started-button {
+    background-color: #0a2371;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    width: 100%;
+    text-align: center;
+}
+
+.get-started-button:hover {
+    background-color: #0d3092;
+}
+
+
+/* --- Media Queries --- */
+@media (max-width: 1100px) {
+    .coaching-card {
+        padding: 30px;
+        width: 48%;
+    }
+}
+
+@media (max-width: 650px) {
+    .coaching-header {
+        text-align: center;
+    }
+    .coaching-title, .coaching-subtitle {
+        text-align: center;
+        max-width: 100%;
+    }
+    .coaching-cards-container {
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    .coaching-card {
+        width: 100%;
+        max-width: 100%;
+        flex-basis: 100%;
+    }
+}

@@ -1,0 +1,197 @@
+/* --- Global Footer Container --- */
+.footer-section-container {
+    background-color: #f7f9fc; /* Light gray/white background */
+    font-family: Arial, sans-serif;
+    padding-top: 50px;
+}
+
+/* --- Contact Us CTA Bar --- */
+.contact-cta-bar {
+    max-width: 1200px;
+    margin: 0 auto 50px auto;
+    padding: 0 20px;
+}
+
+.cta-content {
+    background-color: #0a2371; /* Dark blue background */
+    color: white;
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta-text {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.cta-question {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.cta-action {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.cta-arrow-button {
+    background-color: white;
+    color: #0a2371;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transform: rotate(45deg); /* To match the arrow direction */
+}
+
+/* --- Main Footer --- */
+.main-footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.footer-content {
+    padding-bottom: 40px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.footer-logo-area {
+    margin-bottom: 30px;
+}
+
+.mobius-logo {
+    display: flex;
+    align-items: center;
+    /* Simulate the logo styling */
+    color: #0a2371;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo-icon {
+    /* Placeholder for the small logo icon */
+    background-color: #0a2371;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    margin-right: 8px;
+}
+
+.footer-details-grid {
+    display: flex;
+    justify-content: flex-start;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    flex-basis: auto; /* Allows columns to size naturally */
+    min-width: 150px; /* Prevents columns from getting too narrow */
+}
+
+.column-title {
+    font-size: 14px;
+    color: #555;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.footer-column p, .footer-link-text {
+    font-size: 16px;
+    color: #0a2371;
+    line-height: 1.5;
+    text-decoration: none;
+}
+
+.social-links {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #0a2371;
+    color: #0a2371;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+/* --- Footer Bottom Bar --- */
+.footer-bottom-bar {
+    max-width: 1200px; /* Constrains the content to the main grid */
+    margin: 0 auto;
+    background-color: #0a2371; /* Dark blue background */
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.copyright-text {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.policy-links {
+    display: flex;
+    gap: 20px;
+}
+
+.policy-link {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.policy-link:hover {
+    text-decoration: underline;
+}
+
+/* --- Media Queries --- */
+@media (max-width: 768px) {
+    .cta-text {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .cta-action {
+        font-size: 36px;
+    }
+    .footer-details-grid {
+        gap: 30px 20px;
+        justify-content: space-between;
+    }
+    .footer-column {
+        min-width: 45%;
+    }
+    .footer-bottom-bar {
+        flex-direction: column;
+        text-align: center;
+    }
+    .policy-links {
+        margin-top: 10px;
+    }
+}
